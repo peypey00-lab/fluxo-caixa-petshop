@@ -14,6 +14,14 @@ O dono de um pet shop sabe quanto vende, mas não sabe quanto sobra no fim do m�
 - `Relatorio - Fluxo de caixa jan2025 a nov2026.md`: o que cresceu, o que caiu e desde quando.
 - `dados_brutos/`: os dois arquivos antes da limpeza, para comparar com a aba Base do painel.
 
+## Como usar
+
+1. [Baixe o painel](https://github.com/peypey00-lab/fluxo-caixa-petshop/raw/main/painel_fluxo_caixa_petshop.xlsx) e abra no Excel 2010 ou mais novo, ou no Excel da web, que é gratuito.
+2. Na aba Painel, clique nos botões de ano, mês, grupo, categoria ou forma de pagamento. Os de forma de pagamento filtram só as tabelas de vendas.
+3. Para limpar um filtro, clique no funil no canto dele.
+
+Para conferir, marque 2026 em Ano: o painel mostra R$ 742.914 de entradas e R$ 690.628 de saídas. As cinco linhas da aba Conferencia mostram "OK".
+
 ## Limpeza
 
 | Problema nos dados brutos | Quantidade | O que foi feito |
